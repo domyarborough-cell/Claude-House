@@ -1,8 +1,8 @@
 {
  "site": "https://careficient.com/",
  "brand": "Careficient",
- "generatedAt": "2026-12-05T09:02:00.066Z",
- "durationMs": 36462,
+ "generatedAt": "2026-12-05T17:57:48.810Z",
+ "durationMs": 33997,
  "scores": {
   "seo": 94,
   "aeo": 49,
@@ -11,9 +11,9 @@
  },
  "totals": {
   "pages": 40,
-  "pass": 863,
-  "warn": 162,
-  "fail": 145
+  "pass": 867,
+  "warn": 163,
+  "fail": 140
  },
  "siteChecks": [
   {
@@ -66,7 +66,7 @@
    "id": "ai-crawler-firewall",
    "label": "AI bots not blocked by firewall/CDN",
    "status": "pass",
-   "detail": "GPTBot user-agent got 200, 371,432 bytes",
+   "detail": "GPTBot user-agent got 200, 371,557 bytes",
    "fix": null,
    "weight": 3
   },
@@ -219,59 +219,6 @@
    "impact": 240
   },
   {
-   "category": "seo",
-   "id": "response-time",
-   "label": "Fast server response",
-   "status": "fail",
-   "detail": "3272 ms to full HTML",
-   "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
-   "weight": 2,
-   "scope": "page",
-   "pages": [
-    "https://careficient.com/",
-    "https://careficient.com/news/careficient-appoints-steve-williams-as-chief-technology-office/1128/",
-    "https://careficient.com/news/careficient-named-one-of-the-10-best-technology-solution-providers-in-2023/1125/",
-    "https://careficient.com/news/careficient-signs-passages-hospice-as-a-landmark-enterprise-account/1131/",
-    "https://careficient.com/news/careficient-appoints-gene-creach-as-chief-executive-officer/1147/",
-    "https://careficient.com/news/denise-watson-joins-the-careficient-executive-team-as-vice-president-of-hospice-services/1151/",
-    "https://careficient.com/news/careficient-acquires-home-health-hospice-home-care-palliative-and-rcm-solutions-from-net-health/1153/",
-    "https://careficient.com/news/careficient-announces-pharmacy-integration-with-enclara-pharmacia/1156/",
-    "https://careficient.com/news/careficient-emr-awarded-chap-verified-seal-certification/1158/",
-    "https://careficient.com/news/careficient-becomes-the-first-emr-solution-provider-to-receive-achc-accreditation/1160/",
-    "https://careficient.com/news/careficient-ranks-no-1678-on-the-2022-inc-5000-annual-list/1163/",
-    "https://careficient.com/news/careficient-broadens-pharmacy-solutions-with-highly-anticipated-betterrx-integration/1165/",
-    "https://careficient.com/news/careficient-and-celltrak-partner-for-evv-efficiency/1168/",
-    "https://careficient.com/news/careficient-releases-advanced-e-faxing-capabilities-as-an-add-on-to-the-core-suite-of-emr-solutions/1170/",
-    "https://careficient.com/news/careficient-launches-industry-leading-surveyor-portal-to-expedite-the-survey-process/1172/",
-    "https://careficient.com/news/careficient-announces-expansion-of-rcm-services-to-home-health-and-hospice-agencies/1174/",
-    "https://careficient.com/news/careficient-makes-the-list-as-one-of-the-fastest-growing-private-companies-in-the-south-east/1176/",
-    "https://careficient.com/education/home-health-documentation-strategies-for-cms-audits/1190/",
-    "https://careficient.com/education/documentation-and-how-it-impacts-federal-government-audit-outcomes-in-hospice/1185/",
-    "https://careficient.com/education/home-health-case-management/1178/",
-    "https://careficient.com/education/home-health-proposed-rule-cy2024/3490/",
-    "https://careficient.com/education/the-value-of-leadership-core-values-and-teamwork/3493/",
-    "https://careficient.com/education/using-typical-atypical-opioids-for-managing-pain-end-of-life-care/3496/",
-    "https://careficient.com/education/death-with-dignity-in-hospice-home-health/3499/",
-    "https://careficient.com/news/hhcn-voices-spotlights-careficient/3541/",
-    "https://careficient.com/news/careficient-emr-empowers-agencies-with-robust-self-training-program-careficient-university/3544/",
-    "https://careficient.com/news/cms-to-mandate-home-health-employees-get-covid-shot-or-agency-risks-losing-medicare-reimbursement/3547/",
-    "https://careficient.com/news/flex-for-checks-and-home-health-agencies-you-can-make-a-difference/3549/",
-    "https://careficient.com/news/careficient-named-one-of-americas-fastest-growing-companies-by-inc-magazine-ranks-no-1616/3551/",
-    "https://careficient.com/news/cms-announces-changes-for-notice-of-admission-replacing-rap-in-2022/3555/",
-    "https://careficient.com/news/careficient-appoints-brad-caldwell-chief-operating-officer/3553/",
-    "https://careficient.com/news/wound-documentation-to-avoid-lost-revenue/3557/",
-    "https://careficient.com/education/courageous-conversations-de-prescribing-medications-to-ensure-patients-die-a-good-death/3502/",
-    "https://careficient.com/education/home-health-final-rule/3505/",
-    "https://careficient.com/education/visioneering-home-health-and-hospice/3813/",
-    "https://careficient.com/education/age-friendly-care-at-home-individualizing-patient-care-to-achieve-better-outcomes/3808/",
-    "https://careficient.com/education/the-new-world-of-home-health-surveys-in-2024/3965/",
-    "https://careficient.com/education/grace-for-the-broken-heart/4018/"
-   ],
-   "fails": 37,
-   "warns": 1,
-   "impact": 152
-  },
-  {
    "category": "geo",
    "id": "statistics",
    "label": "Specific facts & statistics",
@@ -322,6 +269,55 @@
    "fails": 27,
    "warns": 10,
    "impact": 148
+  },
+  {
+   "category": "seo",
+   "id": "response-time",
+   "label": "Fast server response",
+   "status": "fail",
+   "detail": "3133 ms to full HTML",
+   "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
+   "weight": 2,
+   "scope": "page",
+   "pages": [
+    "https://careficient.com/",
+    "https://careficient.com/news/careficient-named-one-of-the-10-best-technology-solution-providers-in-2023/1125/",
+    "https://careficient.com/news/careficient-signs-passages-hospice-as-a-landmark-enterprise-account/1131/",
+    "https://careficient.com/news/careficient-appoints-gene-creach-as-chief-executive-officer/1147/",
+    "https://careficient.com/news/careficient-announces-hospice-pharmacy-integration-with-onepoint-patient-care/1149/",
+    "https://careficient.com/news/denise-watson-joins-the-careficient-executive-team-as-vice-president-of-hospice-services/1151/",
+    "https://careficient.com/news/careficient-announces-pharmacy-integration-with-enclara-pharmacia/1156/",
+    "https://careficient.com/news/careficient-emr-awarded-chap-verified-seal-certification/1158/",
+    "https://careficient.com/news/careficient-becomes-the-first-emr-solution-provider-to-receive-achc-accreditation/1160/",
+    "https://careficient.com/news/careficient-ranks-no-1678-on-the-2022-inc-5000-annual-list/1163/",
+    "https://careficient.com/news/careficient-broadens-pharmacy-solutions-with-highly-anticipated-betterrx-integration/1165/",
+    "https://careficient.com/news/careficient-and-celltrak-partner-for-evv-efficiency/1168/",
+    "https://careficient.com/news/careficient-launches-industry-leading-surveyor-portal-to-expedite-the-survey-process/1172/",
+    "https://careficient.com/news/careficient-announces-expansion-of-rcm-services-to-home-health-and-hospice-agencies/1174/",
+    "https://careficient.com/news/careficient-makes-the-list-as-one-of-the-fastest-growing-private-companies-in-the-south-east/1176/",
+    "https://careficient.com/education/home-health-documentation-strategies-for-cms-audits/1190/",
+    "https://careficient.com/education/documentation-and-how-it-impacts-federal-government-audit-outcomes-in-hospice/1185/",
+    "https://careficient.com/education/home-health-case-management/1178/",
+    "https://careficient.com/education/health-equity-as-a-strategy-for-quality-improvement-in-hospice/3487/",
+    "https://careficient.com/education/home-health-proposed-rule-cy2024/3490/",
+    "https://careficient.com/education/the-value-of-leadership-core-values-and-teamwork/3493/",
+    "https://careficient.com/education/using-typical-atypical-opioids-for-managing-pain-end-of-life-care/3496/",
+    "https://careficient.com/education/death-with-dignity-in-hospice-home-health/3499/",
+    "https://careficient.com/news/careficient-emr-empowers-agencies-with-robust-self-training-program-careficient-university/3544/",
+    "https://careficient.com/news/flex-for-checks-and-home-health-agencies-you-can-make-a-difference/3549/",
+    "https://careficient.com/news/careficient-named-one-of-americas-fastest-growing-companies-by-inc-magazine-ranks-no-1616/3551/",
+    "https://careficient.com/news/cms-announces-changes-for-notice-of-admission-replacing-rap-in-2022/3555/",
+    "https://careficient.com/news/careficient-appoints-brad-caldwell-chief-operating-officer/3553/",
+    "https://careficient.com/news/wound-documentation-to-avoid-lost-revenue/3557/",
+    "https://careficient.com/education/courageous-conversations-de-prescribing-medications-to-ensure-patients-die-a-good-death/3502/",
+    "https://careficient.com/education/home-health-final-rule/3505/",
+    "https://careficient.com/education/visioneering-home-health-and-hospice/3813/",
+    "https://careficient.com/education/the-new-world-of-home-health-surveys-in-2024/3965/",
+    "https://careficient.com/education/grace-for-the-broken-heart/4018/"
+   ],
+   "fails": 32,
+   "warns": 2,
+   "impact": 136
   },
   {
    "category": "seo",
@@ -495,7 +491,7 @@
    "id": "freshness",
    "label": "Freshness date signal",
    "status": "warn",
-   "detail": "Updated 1066 days ago",
+   "detail": "Updated 1067 days ago",
    "fix": "Expose dateModified in schema and keep key pages updated within 12 months.",
    "weight": 1,
    "scope": "page",
@@ -577,8 +573,8 @@
   {
    "url": "https://careficient.com/",
    "status": 200,
-   "timeMs": 3272,
-   "bytes": 371432,
+   "timeMs": 3133,
+   "bytes": 371557,
    "title": "Home Health & Hospice EMR Software | Careficient",
    "words": 794,
    "schemaTypes": [
@@ -615,7 +611,7 @@
      "id": "response-time",
      "label": "Fast server response",
      "status": "fail",
-     "detail": "3272 ms to full HTML",
+     "detail": "3133 ms to full HTML",
      "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
@@ -867,8 +863,8 @@
   {
    "url": "https://careficient.com/news/careficient-appoints-steve-williams-as-chief-technology-office/1128/",
    "status": 200,
-   "timeMs": 2281,
-   "bytes": 215751,
+   "timeMs": 768,
+   "bytes": 215645,
    "title": "Careficient Appoints Steve Williams as Chief Technology Officer - Careficient",
    "words": 813,
    "schemaTypes": [
@@ -886,7 +882,7 @@
     "Person"
    ],
    "scores": {
-    "seo": 88,
+    "seo": 95,
     "aeo": 42,
     "geo": 86
    },
@@ -904,9 +900,9 @@
      "category": "seo",
      "id": "response-time",
      "label": "Fast server response",
-     "status": "fail",
-     "detail": "2281 ms to full HTML",
-     "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
+     "status": "pass",
+     "detail": "768 ms to full HTML",
+     "fix": null,
      "weight": 2
     },
     {
@@ -1121,7 +1117,7 @@
      "id": "freshness",
      "label": "Freshness date signal",
      "status": "warn",
-     "detail": "Updated 1066 days ago",
+     "detail": "Updated 1067 days ago",
      "fix": "Expose dateModified in schema and keep key pages updated within 12 months.",
      "weight": 1
     },
@@ -1157,8 +1153,8 @@
   {
    "url": "https://careficient.com/news/careficient-named-one-of-the-10-best-technology-solution-providers-in-2023/1125/",
    "status": 200,
-   "timeMs": 2491,
-   "bytes": 215261,
+   "timeMs": 2337,
+   "bytes": 215043,
    "title": "Careficient Named One of the 10 Best Technology Solution Providers in 2023 - Careficient",
    "words": 797,
    "schemaTypes": [
@@ -1195,7 +1191,7 @@
      "id": "response-time",
      "label": "Fast server response",
      "status": "fail",
-     "detail": "2491 ms to full HTML",
+     "detail": "2337 ms to full HTML",
      "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
@@ -1411,7 +1407,7 @@
      "id": "freshness",
      "label": "Freshness date signal",
      "status": "warn",
-     "detail": "Updated 1066 days ago",
+     "detail": "Updated 1067 days ago",
      "fix": "Expose dateModified in schema and keep key pages updated within 12 months.",
      "weight": 1
     },
@@ -1447,8 +1443,8 @@
   {
    "url": "https://careficient.com/news/careficient-signs-passages-hospice-as-a-landmark-enterprise-account/1131/",
    "status": 200,
-   "timeMs": 2559,
-   "bytes": 220882,
+   "timeMs": 2661,
+   "bytes": 220896,
    "title": "Careficient Signs Passages Hospice as a Landmark Enterprise Account - Careficient",
    "words": 1026,
    "schemaTypes": [
@@ -1485,7 +1481,7 @@
      "id": "response-time",
      "label": "Fast server response",
      "status": "fail",
-     "detail": "2559 ms to full HTML",
+     "detail": "2661 ms to full HTML",
      "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
@@ -1701,7 +1697,7 @@
      "id": "freshness",
      "label": "Freshness date signal",
      "status": "warn",
-     "detail": "Updated 1066 days ago",
+     "detail": "Updated 1067 days ago",
      "fix": "Expose dateModified in schema and keep key pages updated within 12 months.",
      "weight": 1
     },
@@ -1737,8 +1733,8 @@
   {
    "url": "https://careficient.com/news/careficient-appoints-gene-creach-as-chief-executive-officer/1147/",
    "status": 200,
-   "timeMs": 2809,
-   "bytes": 218314,
+   "timeMs": 1055,
+   "bytes": 218036,
    "title": "Careficient Appoints Gene Creach as Chief Executive Officer - Careficient",
    "words": 849,
    "schemaTypes": [
@@ -1756,7 +1752,7 @@
     "Person"
    ],
    "scores": {
-    "seo": 88,
+    "seo": 91,
     "aeo": 42,
     "geo": 77
    },
@@ -1774,8 +1770,8 @@
      "category": "seo",
      "id": "response-time",
      "label": "Fast server response",
-     "status": "fail",
-     "detail": "2809 ms to full HTML",
+     "status": "warn",
+     "detail": "1055 ms to full HTML",
      "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
@@ -1964,7 +1960,7 @@
      "id": "server-rendered",
      "label": "Content in raw HTML (no JS needed)",
      "status": "pass",
-     "detail": "849 words in server HTML · text/HTML ratio 2.5%",
+     "detail": "849 words in server HTML · text/HTML ratio 2.6%",
      "fix": null,
      "weight": 3
     },
@@ -2027,8 +2023,8 @@
   {
    "url": "https://careficient.com/news/careficient-announces-hospice-pharmacy-integration-with-onepoint-patient-care/1149/",
    "status": 200,
-   "timeMs": 787,
-   "bytes": 216598,
+   "timeMs": 2273,
+   "bytes": 216627,
    "title": "Careficient Announces Hospice Pharmacy Integration with OnePoint Patient Care - Careficient",
    "words": 771,
    "schemaTypes": [
@@ -2046,7 +2042,7 @@
     "Person"
    ],
    "scores": {
-    "seo": 95,
+    "seo": 88,
     "aeo": 42,
     "geo": 86
    },
@@ -2064,9 +2060,9 @@
      "category": "seo",
      "id": "response-time",
      "label": "Fast server response",
-     "status": "pass",
-     "detail": "787 ms to full HTML",
-     "fix": null,
+     "status": "fail",
+     "detail": "2273 ms to full HTML",
+     "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
     {
@@ -2317,8 +2313,8 @@
   {
    "url": "https://careficient.com/news/denise-watson-joins-the-careficient-executive-team-as-vice-president-of-hospice-services/1151/",
    "status": 200,
-   "timeMs": 2225,
-   "bytes": 219740,
+   "timeMs": 967,
+   "bytes": 219846,
    "title": "Denise Watson Joins the Careficient Executive Team as Vice President of Hospice Services - Careficient",
    "words": 945,
    "schemaTypes": [
@@ -2336,7 +2332,7 @@
     "Person"
    ],
    "scores": {
-    "seo": 88,
+    "seo": 91,
     "aeo": 42,
     "geo": 77
    },
@@ -2354,8 +2350,8 @@
      "category": "seo",
      "id": "response-time",
      "label": "Fast server response",
-     "status": "fail",
-     "detail": "2225 ms to full HTML",
+     "status": "warn",
+     "detail": "967 ms to full HTML",
      "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
@@ -2607,8 +2603,8 @@
   {
    "url": "https://careficient.com/news/careficient-acquires-home-health-hospice-home-care-palliative-and-rcm-solutions-from-net-health/1153/",
    "status": 200,
-   "timeMs": 2221,
-   "bytes": 217350,
+   "timeMs": 747,
+   "bytes": 217613,
    "title": "Careficient Acquires Home Health, Hospice, Home Care, Palliative and RCM Solutions from Net Health - Careficient",
    "words": 916,
    "schemaTypes": [
@@ -2626,7 +2622,7 @@
     "Person"
    ],
    "scores": {
-    "seo": 88,
+    "seo": 95,
     "aeo": 42,
     "geo": 77
    },
@@ -2644,9 +2640,9 @@
      "category": "seo",
      "id": "response-time",
      "label": "Fast server response",
-     "status": "fail",
-     "detail": "2221 ms to full HTML",
-     "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
+     "status": "pass",
+     "detail": "747 ms to full HTML",
+     "fix": null,
      "weight": 2
     },
     {
@@ -2897,8 +2893,8 @@
   {
    "url": "https://careficient.com/news/careficient-announces-pharmacy-integration-with-enclara-pharmacia/1156/",
    "status": 200,
-   "timeMs": 2249,
-   "bytes": 216835,
+   "timeMs": 2238,
+   "bytes": 216973,
    "title": "Careficient Announces Pharmacy Integration with Enclara Pharmacia - Careficient",
    "words": 741,
    "schemaTypes": [
@@ -2935,7 +2931,7 @@
      "id": "response-time",
      "label": "Fast server response",
      "status": "fail",
-     "detail": "2249 ms to full HTML",
+     "detail": "2238 ms to full HTML",
      "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
@@ -3187,8 +3183,8 @@
   {
    "url": "https://careficient.com/news/careficient-emr-awarded-chap-verified-seal-certification/1158/",
    "status": 200,
-   "timeMs": 2273,
-   "bytes": 217102,
+   "timeMs": 2262,
+   "bytes": 216833,
    "title": "Careficient EMR Awarded “CHAP VERIFIED” Seal Certification - Careficient",
    "words": 817,
    "schemaTypes": [
@@ -3225,7 +3221,7 @@
      "id": "response-time",
      "label": "Fast server response",
      "status": "fail",
-     "detail": "2273 ms to full HTML",
+     "detail": "2262 ms to full HTML",
      "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
@@ -3477,8 +3473,8 @@
   {
    "url": "https://careficient.com/news/careficient-becomes-the-first-emr-solution-provider-to-receive-achc-accreditation/1160/",
    "status": 200,
-   "timeMs": 2240,
-   "bytes": 219138,
+   "timeMs": 2290,
+   "bytes": 219125,
    "title": "Careficient Becomes the First EMR Solution Provider to Receive ACHC Accreditation - Careficient",
    "words": 813,
    "schemaTypes": [
@@ -3515,7 +3511,7 @@
      "id": "response-time",
      "label": "Fast server response",
      "status": "fail",
-     "detail": "2240 ms to full HTML",
+     "detail": "2290 ms to full HTML",
      "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
@@ -3767,8 +3763,8 @@
   {
    "url": "https://careficient.com/news/careficient-ranks-no-1678-on-the-2022-inc-5000-annual-list/1163/",
    "status": 200,
-   "timeMs": 2294,
-   "bytes": 217727,
+   "timeMs": 2244,
+   "bytes": 218000,
    "title": "Careficient Ranks No.1678 on the 2022 Inc. 5000 Annual List - Careficient",
    "words": 1088,
    "schemaTypes": [
@@ -3805,7 +3801,7 @@
      "id": "response-time",
      "label": "Fast server response",
      "status": "fail",
-     "detail": "2294 ms to full HTML",
+     "detail": "2244 ms to full HTML",
      "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
@@ -4057,8 +4053,8 @@
   {
    "url": "https://careficient.com/news/careficient-broadens-pharmacy-solutions-with-highly-anticipated-betterrx-integration/1165/",
    "status": 200,
-   "timeMs": 2249,
-   "bytes": 216913,
+   "timeMs": 2270,
+   "bytes": 217052,
    "title": "Careficient Broadens Pharmacy Solutions with Highly Anticipated BetterRX Integration - Careficient",
    "words": 850,
    "schemaTypes": [
@@ -4095,7 +4091,7 @@
      "id": "response-time",
      "label": "Fast server response",
      "status": "fail",
-     "detail": "2249 ms to full HTML",
+     "detail": "2270 ms to full HTML",
      "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
@@ -4347,8 +4343,8 @@
   {
    "url": "https://careficient.com/news/careficient-and-celltrak-partner-for-evv-efficiency/1168/",
    "status": 200,
-   "timeMs": 2282,
-   "bytes": 218284,
+   "timeMs": 2247,
+   "bytes": 218420,
    "title": "Careficient and CellTrak Partner for EVV Efficiency - Careficient",
    "words": 976,
    "schemaTypes": [
@@ -4385,7 +4381,7 @@
      "id": "response-time",
      "label": "Fast server response",
      "status": "fail",
-     "detail": "2282 ms to full HTML",
+     "detail": "2247 ms to full HTML",
      "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
@@ -4637,8 +4633,8 @@
   {
    "url": "https://careficient.com/news/careficient-releases-advanced-e-faxing-capabilities-as-an-add-on-to-the-core-suite-of-emr-solutions/1170/",
    "status": 200,
-   "timeMs": 2295,
-   "bytes": 218249,
+   "timeMs": 799,
+   "bytes": 218262,
    "title": "Careficient Releases Advanced e-Faxing Capabilities as an Add-on to the Core Suite of EMR Solutions - Careficient",
    "words": 692,
    "schemaTypes": [
@@ -4656,7 +4652,7 @@
     "Person"
    ],
    "scores": {
-    "seo": 88,
+    "seo": 95,
     "aeo": 42,
     "geo": 77
    },
@@ -4674,9 +4670,9 @@
      "category": "seo",
      "id": "response-time",
      "label": "Fast server response",
-     "status": "fail",
-     "detail": "2295 ms to full HTML",
-     "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
+     "status": "pass",
+     "detail": "799 ms to full HTML",
+     "fix": null,
      "weight": 2
     },
     {
@@ -4927,8 +4923,8 @@
   {
    "url": "https://careficient.com/news/careficient-launches-industry-leading-surveyor-portal-to-expedite-the-survey-process/1172/",
    "status": 200,
-   "timeMs": 2215,
-   "bytes": 215367,
+   "timeMs": 2275,
+   "bytes": 215507,
    "title": "Careficient Launches Industry Leading Surveyor Portal to Expedite the Survey Process - Careficient",
    "words": 701,
    "schemaTypes": [
@@ -4965,7 +4961,7 @@
      "id": "response-time",
      "label": "Fast server response",
      "status": "fail",
-     "detail": "2215 ms to full HTML",
+     "detail": "2275 ms to full HTML",
      "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
@@ -5217,8 +5213,8 @@
   {
    "url": "https://careficient.com/news/careficient-announces-expansion-of-rcm-services-to-home-health-and-hospice-agencies/1174/",
    "status": 200,
-   "timeMs": 2195,
-   "bytes": 215566,
+   "timeMs": 2239,
+   "bytes": 215523,
    "title": "Careficient Announces Expansion of RCM Services to Home Health and Hospice Agencies - Careficient",
    "words": 702,
    "schemaTypes": [
@@ -5255,7 +5251,7 @@
      "id": "response-time",
      "label": "Fast server response",
      "status": "fail",
-     "detail": "2195 ms to full HTML",
+     "detail": "2239 ms to full HTML",
      "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
@@ -5507,8 +5503,8 @@
   {
    "url": "https://careficient.com/news/careficient-makes-the-list-as-one-of-the-fastest-growing-private-companies-in-the-south-east/1176/",
    "status": 200,
-   "timeMs": 2294,
-   "bytes": 218702,
+   "timeMs": 2249,
+   "bytes": 218616,
    "title": "Careficient Makes the List as one of the Fastest-Growing Private Companies in the South East - Careficient",
    "words": 1078,
    "schemaTypes": [
@@ -5545,7 +5541,7 @@
      "id": "response-time",
      "label": "Fast server response",
      "status": "fail",
-     "detail": "2294 ms to full HTML",
+     "detail": "2249 ms to full HTML",
      "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
@@ -5797,7 +5793,7 @@
   {
    "url": "https://careficient.com/education/home-health-documentation-strategies-for-cms-audits/1190/",
    "status": 200,
-   "timeMs": 2250,
+   "timeMs": 2225,
    "bytes": 213406,
    "title": "Home Health Documentation Strategies for CMS Audits - Careficient",
    "words": 504,
@@ -5835,7 +5831,7 @@
      "id": "response-time",
      "label": "Fast server response",
      "status": "fail",
-     "detail": "2250 ms to full HTML",
+     "detail": "2225 ms to full HTML",
      "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
@@ -6087,8 +6083,8 @@
   {
    "url": "https://careficient.com/education/documentation-and-how-it-impacts-federal-government-audit-outcomes-in-hospice/1185/",
    "status": 200,
-   "timeMs": 2217,
-   "bytes": 214055,
+   "timeMs": 2329,
+   "bytes": 214056,
    "title": "Documentation and how it Impacts Federal Government Audit Outcomes in Hospice - Careficient",
    "words": 517,
    "schemaTypes": [
@@ -6125,7 +6121,7 @@
      "id": "response-time",
      "label": "Fast server response",
      "status": "fail",
-     "detail": "2217 ms to full HTML",
+     "detail": "2329 ms to full HTML",
      "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
@@ -6377,8 +6373,8 @@
   {
    "url": "https://careficient.com/education/home-health-case-management/1178/",
    "status": 200,
-   "timeMs": 2283,
-   "bytes": 211747,
+   "timeMs": 2265,
+   "bytes": 211728,
    "title": "Home Health Case Management - Careficient",
    "words": 458,
    "schemaTypes": [
@@ -6415,7 +6411,7 @@
      "id": "response-time",
      "label": "Fast server response",
      "status": "fail",
-     "detail": "2283 ms to full HTML",
+     "detail": "2265 ms to full HTML",
      "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
@@ -6667,8 +6663,8 @@
   {
    "url": "https://careficient.com/education/health-equity-as-a-strategy-for-quality-improvement-in-hospice/3487/",
    "status": 200,
-   "timeMs": 790,
-   "bytes": 212536,
+   "timeMs": 2251,
+   "bytes": 212578,
    "title": "Health Equity as a Strategy for Quality Improvement in Hospice - Careficient",
    "words": 513,
    "schemaTypes": [
@@ -6686,7 +6682,7 @@
     "Person"
    ],
    "scores": {
-    "seo": 95,
+    "seo": 88,
     "aeo": 42,
     "geo": 77
    },
@@ -6704,9 +6700,9 @@
      "category": "seo",
      "id": "response-time",
      "label": "Fast server response",
-     "status": "pass",
-     "detail": "790 ms to full HTML",
-     "fix": null,
+     "status": "fail",
+     "detail": "2251 ms to full HTML",
+     "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
     {
@@ -6957,8 +6953,8 @@
   {
    "url": "https://careficient.com/education/home-health-proposed-rule-cy2024/3490/",
    "status": 200,
-   "timeMs": 2392,
-   "bytes": 211333,
+   "timeMs": 2224,
+   "bytes": 211219,
    "title": "Home Health Proposed Rule CY2024 - Careficient",
    "words": 461,
    "schemaTypes": [
@@ -6995,7 +6991,7 @@
      "id": "response-time",
      "label": "Fast server response",
      "status": "fail",
-     "detail": "2392 ms to full HTML",
+     "detail": "2224 ms to full HTML",
      "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
@@ -7247,8 +7243,8 @@
   {
    "url": "https://careficient.com/education/the-value-of-leadership-core-values-and-teamwork/3493/",
    "status": 200,
-   "timeMs": 2284,
-   "bytes": 212136,
+   "timeMs": 2217,
+   "bytes": 212158,
    "title": "The Value of Leadership, Core Values and Teamwork - Careficient",
    "words": 514,
    "schemaTypes": [
@@ -7285,7 +7281,7 @@
      "id": "response-time",
      "label": "Fast server response",
      "status": "fail",
-     "detail": "2284 ms to full HTML",
+     "detail": "2217 ms to full HTML",
      "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
@@ -7538,7 +7534,7 @@
    "url": "https://careficient.com/education/using-typical-atypical-opioids-for-managing-pain-end-of-life-care/3496/",
    "status": 200,
    "timeMs": 2274,
-   "bytes": 212436,
+   "bytes": 212600,
    "title": "Using Typical & Atypical Opioids for Managing Pain & End-of-life Care - Careficient",
    "words": 508,
    "schemaTypes": [
@@ -7827,8 +7823,8 @@
   {
    "url": "https://careficient.com/education/death-with-dignity-in-hospice-home-health/3499/",
    "status": 200,
-   "timeMs": 2275,
-   "bytes": 212054,
+   "timeMs": 2258,
+   "bytes": 212104,
    "title": "Death with Dignity in Hospice & Home Health - Careficient",
    "words": 503,
    "schemaTypes": [
@@ -7865,7 +7861,7 @@
      "id": "response-time",
      "label": "Fast server response",
      "status": "fail",
-     "detail": "2275 ms to full HTML",
+     "detail": "2258 ms to full HTML",
      "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
@@ -8117,8 +8113,8 @@
   {
    "url": "https://careficient.com/news/hhcn-voices-spotlights-careficient/3541/",
    "status": 200,
-   "timeMs": 845,
-   "bytes": 228848,
+   "timeMs": 757,
+   "bytes": 228804,
    "title": "HHCN Voices spotlights Careficient - Careficient",
    "words": 2184,
    "schemaTypes": [
@@ -8136,7 +8132,7 @@
     "Person"
    ],
    "scores": {
-    "seo": 96,
+    "seo": 100,
     "aeo": 42,
     "geo": 95
    },
@@ -8154,9 +8150,9 @@
      "category": "seo",
      "id": "response-time",
      "label": "Fast server response",
-     "status": "warn",
-     "detail": "845 ms to full HTML",
-     "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
+     "status": "pass",
+     "detail": "757 ms to full HTML",
+     "fix": null,
      "weight": 2
     },
     {
@@ -8371,7 +8367,7 @@
      "id": "freshness",
      "label": "Freshness date signal",
      "status": "warn",
-     "detail": "Updated 1059 days ago",
+     "detail": "Updated 1060 days ago",
      "fix": "Expose dateModified in schema and keep key pages updated within 12 months.",
      "weight": 1
     },
@@ -8407,8 +8403,8 @@
   {
    "url": "https://careficient.com/news/careficient-emr-empowers-agencies-with-robust-self-training-program-careficient-university/3544/",
    "status": 200,
-   "timeMs": 2256,
-   "bytes": 216717,
+   "timeMs": 2271,
+   "bytes": 216903,
    "title": "Careficient EMR Empowers Agencies with Robust Self-Training Program Careficient University - Careficient",
    "words": 896,
    "schemaTypes": [
@@ -8445,7 +8441,7 @@
      "id": "response-time",
      "label": "Fast server response",
      "status": "fail",
-     "detail": "2256 ms to full HTML",
+     "detail": "2271 ms to full HTML",
      "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
@@ -8661,7 +8657,7 @@
      "id": "freshness",
      "label": "Freshness date signal",
      "status": "warn",
-     "detail": "Updated 1059 days ago",
+     "detail": "Updated 1060 days ago",
      "fix": "Expose dateModified in schema and keep key pages updated within 12 months.",
      "weight": 1
     },
@@ -8697,8 +8693,8 @@
   {
    "url": "https://careficient.com/news/cms-to-mandate-home-health-employees-get-covid-shot-or-agency-risks-losing-medicare-reimbursement/3547/",
    "status": 200,
-   "timeMs": 2258,
-   "bytes": 216816,
+   "timeMs": 755,
+   "bytes": 216840,
    "title": "CMS to mandate Home Health employees get Covid shot, or agency risks losing Medicare reimbursement - Careficient",
    "words": 936,
    "schemaTypes": [
@@ -8716,7 +8712,7 @@
     "Person"
    ],
    "scores": {
-    "seo": 88,
+    "seo": 95,
     "aeo": 42,
     "geo": 86
    },
@@ -8734,9 +8730,9 @@
      "category": "seo",
      "id": "response-time",
      "label": "Fast server response",
-     "status": "fail",
-     "detail": "2258 ms to full HTML",
-     "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
+     "status": "pass",
+     "detail": "755 ms to full HTML",
+     "fix": null,
      "weight": 2
     },
     {
@@ -8951,7 +8947,7 @@
      "id": "freshness",
      "label": "Freshness date signal",
      "status": "warn",
-     "detail": "Updated 1059 days ago",
+     "detail": "Updated 1060 days ago",
      "fix": "Expose dateModified in schema and keep key pages updated within 12 months.",
      "weight": 1
     },
@@ -8987,8 +8983,8 @@
   {
    "url": "https://careficient.com/news/flex-for-checks-and-home-health-agencies-you-can-make-a-difference/3549/",
    "status": 200,
-   "timeMs": 2464,
-   "bytes": 213525,
+   "timeMs": 2481,
+   "bytes": 213504,
    "title": "Flex for Checks and Home Health Agencies - You Can Make a Difference - Careficient",
    "words": 576,
    "schemaTypes": [
@@ -9025,7 +9021,7 @@
      "id": "response-time",
      "label": "Fast server response",
      "status": "fail",
-     "detail": "2464 ms to full HTML",
+     "detail": "2481 ms to full HTML",
      "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
@@ -9241,7 +9237,7 @@
      "id": "freshness",
      "label": "Freshness date signal",
      "status": "warn",
-     "detail": "Updated 1059 days ago",
+     "detail": "Updated 1060 days ago",
      "fix": "Expose dateModified in schema and keep key pages updated within 12 months.",
      "weight": 1
     },
@@ -9277,8 +9273,8 @@
   {
    "url": "https://careficient.com/news/careficient-named-one-of-americas-fastest-growing-companies-by-inc-magazine-ranks-no-1616/3551/",
    "status": 200,
-   "timeMs": 2428,
-   "bytes": 218821,
+   "timeMs": 2238,
+   "bytes": 218943,
    "title": "Careficient named one of America’s Fastest-Growing Companies by Inc. Magazine. Ranks No. 1,616 - Careficient",
    "words": 1038,
    "schemaTypes": [
@@ -9315,7 +9311,7 @@
      "id": "response-time",
      "label": "Fast server response",
      "status": "fail",
-     "detail": "2428 ms to full HTML",
+     "detail": "2238 ms to full HTML",
      "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
@@ -9531,7 +9527,7 @@
      "id": "freshness",
      "label": "Freshness date signal",
      "status": "warn",
-     "detail": "Updated 1059 days ago",
+     "detail": "Updated 1060 days ago",
      "fix": "Expose dateModified in schema and keep key pages updated within 12 months.",
      "weight": 1
     },
@@ -9567,8 +9563,8 @@
   {
    "url": "https://careficient.com/news/cms-announces-changes-for-notice-of-admission-replacing-rap-in-2022/3555/",
    "status": 200,
-   "timeMs": 2357,
-   "bytes": 212938,
+   "timeMs": 2246,
+   "bytes": 213084,
    "title": "CMS Announces Changes for Notice of Admission Replacing RAP in 2022 - Careficient",
    "words": 547,
    "schemaTypes": [
@@ -9605,7 +9601,7 @@
      "id": "response-time",
      "label": "Fast server response",
      "status": "fail",
-     "detail": "2357 ms to full HTML",
+     "detail": "2246 ms to full HTML",
      "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
@@ -9821,7 +9817,7 @@
      "id": "freshness",
      "label": "Freshness date signal",
      "status": "warn",
-     "detail": "Updated 1059 days ago",
+     "detail": "Updated 1060 days ago",
      "fix": "Expose dateModified in schema and keep key pages updated within 12 months.",
      "weight": 1
     },
@@ -9857,8 +9853,8 @@
   {
    "url": "https://careficient.com/news/careficient-appoints-brad-caldwell-chief-operating-officer/3553/",
    "status": 200,
-   "timeMs": 2305,
-   "bytes": 212108,
+   "timeMs": 2265,
+   "bytes": 212234,
    "title": "Careficient appoints Brad Caldwell Chief Operating Officer - Careficient",
    "words": 503,
    "schemaTypes": [
@@ -9895,7 +9891,7 @@
      "id": "response-time",
      "label": "Fast server response",
      "status": "fail",
-     "detail": "2305 ms to full HTML",
+     "detail": "2265 ms to full HTML",
      "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
@@ -10111,7 +10107,7 @@
      "id": "freshness",
      "label": "Freshness date signal",
      "status": "warn",
-     "detail": "Updated 1059 days ago",
+     "detail": "Updated 1060 days ago",
      "fix": "Expose dateModified in schema and keep key pages updated within 12 months.",
      "weight": 1
     },
@@ -10147,8 +10143,8 @@
   {
    "url": "https://careficient.com/news/wound-documentation-to-avoid-lost-revenue/3557/",
    "status": 200,
-   "timeMs": 2553,
-   "bytes": 212359,
+   "timeMs": 2233,
+   "bytes": 212406,
    "title": "Wound Documentation to Avoid Lost Revenue - Careficient",
    "words": 600,
    "schemaTypes": [
@@ -10185,7 +10181,7 @@
      "id": "response-time",
      "label": "Fast server response",
      "status": "fail",
-     "detail": "2553 ms to full HTML",
+     "detail": "2233 ms to full HTML",
      "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
@@ -10401,7 +10397,7 @@
      "id": "freshness",
      "label": "Freshness date signal",
      "status": "warn",
-     "detail": "Updated 1059 days ago",
+     "detail": "Updated 1060 days ago",
      "fix": "Expose dateModified in schema and keep key pages updated within 12 months.",
      "weight": 1
     },
@@ -10437,8 +10433,8 @@
   {
    "url": "https://careficient.com/education/courageous-conversations-de-prescribing-medications-to-ensure-patients-die-a-good-death/3502/",
    "status": 200,
-   "timeMs": 2379,
-   "bytes": 213487,
+   "timeMs": 2206,
+   "bytes": 213419,
    "title": "Courageous Conversations: De-prescribing Medications to Ensure Patients 'Die a Good Death' - Careficient",
    "words": 571,
    "schemaTypes": [
@@ -10475,7 +10471,7 @@
      "id": "response-time",
      "label": "Fast server response",
      "status": "fail",
-     "detail": "2379 ms to full HTML",
+     "detail": "2206 ms to full HTML",
      "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
@@ -10727,8 +10723,8 @@
   {
    "url": "https://careficient.com/education/home-health-final-rule/3505/",
    "status": 200,
-   "timeMs": 2285,
-   "bytes": 211731,
+   "timeMs": 2201,
+   "bytes": 211733,
    "title": "Home Health Final Rule - Careficient",
    "words": 497,
    "schemaTypes": [
@@ -10765,7 +10761,7 @@
      "id": "response-time",
      "label": "Fast server response",
      "status": "fail",
-     "detail": "2285 ms to full HTML",
+     "detail": "2201 ms to full HTML",
      "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
@@ -11017,8 +11013,8 @@
   {
    "url": "https://careficient.com/education/visioneering-home-health-and-hospice/3813/",
    "status": 200,
-   "timeMs": 2410,
-   "bytes": 212238,
+   "timeMs": 2204,
+   "bytes": 212407,
    "title": "Visioneering Home Health and Hospice - Careficient",
    "words": 551,
    "schemaTypes": [
@@ -11055,7 +11051,7 @@
      "id": "response-time",
      "label": "Fast server response",
      "status": "fail",
-     "detail": "2410 ms to full HTML",
+     "detail": "2204 ms to full HTML",
      "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
@@ -11307,8 +11303,8 @@
   {
    "url": "https://careficient.com/education/age-friendly-care-at-home-individualizing-patient-care-to-achieve-better-outcomes/3808/",
    "status": 200,
-   "timeMs": 2250,
-   "bytes": 213446,
+   "timeMs": 757,
+   "bytes": 213574,
    "title": "Age Friendly Care at Home – Individualizing Patient Care to Achieve Better Outcomes - Careficient",
    "words": 552,
    "schemaTypes": [
@@ -11326,7 +11322,7 @@
     "Person"
    ],
    "scores": {
-    "seo": 88,
+    "seo": 95,
     "aeo": 42,
     "geo": 77
    },
@@ -11344,9 +11340,9 @@
      "category": "seo",
      "id": "response-time",
      "label": "Fast server response",
-     "status": "fail",
-     "detail": "2250 ms to full HTML",
-     "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
+     "status": "pass",
+     "detail": "757 ms to full HTML",
+     "fix": null,
      "weight": 2
     },
     {
@@ -11561,7 +11557,7 @@
      "id": "freshness",
      "label": "Freshness date signal",
      "status": "warn",
-     "detail": "Updated 1003 days ago",
+     "detail": "Updated 1004 days ago",
      "fix": "Expose dateModified in schema and keep key pages updated within 12 months.",
      "weight": 1
     },
@@ -11597,8 +11593,8 @@
   {
    "url": "https://careficient.com/education/the-new-world-of-home-health-surveys-in-2024/3965/",
    "status": 200,
-   "timeMs": 2253,
-   "bytes": 212644,
+   "timeMs": 2331,
+   "bytes": 212674,
    "title": "The New World of Home Health Surveys in 2024 - Careficient",
    "words": 571,
    "schemaTypes": [
@@ -11635,7 +11631,7 @@
      "id": "response-time",
      "label": "Fast server response",
      "status": "fail",
-     "detail": "2253 ms to full HTML",
+     "detail": "2331 ms to full HTML",
      "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
@@ -11887,8 +11883,8 @@
   {
    "url": "https://careficient.com/education/grace-for-the-broken-heart/4018/",
    "status": 200,
-   "timeMs": 2177,
-   "bytes": 211844,
+   "timeMs": 2315,
+   "bytes": 211818,
    "title": "Grace for the Broken Heart - Careficient",
    "words": 514,
    "schemaTypes": [
@@ -11925,7 +11921,7 @@
      "id": "response-time",
      "label": "Fast server response",
      "status": "fail",
-     "detail": "2177 ms to full HTML",
+     "detail": "2315 ms to full HTML",
      "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
