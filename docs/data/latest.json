@@ -1,8 +1,8 @@
 {
  "site": "https://careficient.com/",
  "brand": "Careficient",
- "generatedAt": "2026-12-07T21:52:12.389Z",
- "durationMs": 31140,
+ "generatedAt": "2026-12-08T07:41:51.716Z",
+ "durationMs": 40368,
  "scores": {
   "seo": 94,
   "aeo": 49,
@@ -11,9 +11,9 @@
  },
  "totals": {
   "pages": 40,
-  "pass": 864,
-  "warn": 163,
-  "fail": 143
+  "pass": 861,
+  "warn": 162,
+  "fail": 147
  },
  "siteChecks": [
   {
@@ -66,7 +66,7 @@
    "id": "ai-crawler-firewall",
    "label": "AI bots not blocked by firewall/CDN",
    "status": "pass",
-   "detail": "GPTBot user-agent got 200, 371,545 bytes",
+   "detail": "GPTBot user-agent got 200, 403,646 bytes",
    "fix": null,
    "weight": 3
   },
@@ -223,7 +223,7 @@
    "id": "response-time",
    "label": "Fast server response",
    "status": "fail",
-   "detail": "1144 ms to full HTML",
+   "detail": "3419 ms to full HTML",
    "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
    "weight": 2,
    "scope": "page",
@@ -241,6 +241,7 @@
     "https://careficient.com/news/careficient-becomes-the-first-emr-solution-provider-to-receive-achc-accreditation/1160/",
     "https://careficient.com/news/careficient-ranks-no-1678-on-the-2022-inc-5000-annual-list/1163/",
     "https://careficient.com/news/careficient-broadens-pharmacy-solutions-with-highly-anticipated-betterrx-integration/1165/",
+    "https://careficient.com/news/careficient-and-celltrak-partner-for-evv-efficiency/1168/",
     "https://careficient.com/news/careficient-releases-advanced-e-faxing-capabilities-as-an-add-on-to-the-core-suite-of-emr-solutions/1170/",
     "https://careficient.com/news/careficient-launches-industry-leading-surveyor-portal-to-expedite-the-survey-process/1172/",
     "https://careficient.com/news/careficient-announces-expansion-of-rcm-services-to-home-health-and-hospice-agencies/1174/",
@@ -250,11 +251,13 @@
     "https://careficient.com/education/home-health-case-management/1178/",
     "https://careficient.com/education/health-equity-as-a-strategy-for-quality-improvement-in-hospice/3487/",
     "https://careficient.com/education/home-health-proposed-rule-cy2024/3490/",
+    "https://careficient.com/education/the-value-of-leadership-core-values-and-teamwork/3493/",
     "https://careficient.com/education/using-typical-atypical-opioids-for-managing-pain-end-of-life-care/3496/",
     "https://careficient.com/education/death-with-dignity-in-hospice-home-health/3499/",
     "https://careficient.com/news/hhcn-voices-spotlights-careficient/3541/",
     "https://careficient.com/news/careficient-emr-empowers-agencies-with-robust-self-training-program-careficient-university/3544/",
     "https://careficient.com/news/cms-to-mandate-home-health-employees-get-covid-shot-or-agency-risks-losing-medicare-reimbursement/3547/",
+    "https://careficient.com/news/flex-for-checks-and-home-health-agencies-you-can-make-a-difference/3549/",
     "https://careficient.com/news/careficient-named-one-of-americas-fastest-growing-companies-by-inc-magazine-ranks-no-1616/3551/",
     "https://careficient.com/news/cms-announces-changes-for-notice-of-admission-replacing-rap-in-2022/3555/",
     "https://careficient.com/news/careficient-appoints-brad-caldwell-chief-operating-officer/3553/",
@@ -266,9 +269,9 @@
     "https://careficient.com/education/the-new-world-of-home-health-surveys-in-2024/3965/",
     "https://careficient.com/education/grace-for-the-broken-heart/4018/"
    ],
-   "fails": 35,
-   "warns": 2,
-   "impact": 148
+   "fails": 39,
+   "warns": 1,
+   "impact": 160
   },
   {
    "category": "geo",
@@ -576,8 +579,8 @@
   {
    "url": "https://careficient.com/",
    "status": 200,
-   "timeMs": 1144,
-   "bytes": 371545,
+   "timeMs": 3419,
+   "bytes": 403646,
    "title": "Home Health & Hospice EMR Software | Careficient",
    "words": 794,
    "schemaTypes": [
@@ -595,7 +598,7 @@
     "Audience"
    ],
    "scores": {
-    "seo": 95,
+    "seo": 91,
     "aeo": 42,
     "geo": 82
    },
@@ -613,8 +616,8 @@
      "category": "seo",
      "id": "response-time",
      "label": "Fast server response",
-     "status": "warn",
-     "detail": "1144 ms to full HTML",
+     "status": "fail",
+     "detail": "3419 ms to full HTML",
      "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
@@ -803,7 +806,7 @@
      "id": "server-rendered",
      "label": "Content in raw HTML (no JS needed)",
      "status": "pass",
-     "detail": "794 words in server HTML · text/HTML ratio 1.5%",
+     "detail": "794 words in server HTML · text/HTML ratio 1.4%",
      "fix": null,
      "weight": 3
     },
@@ -866,8 +869,8 @@
   {
    "url": "https://careficient.com/news/careficient-appoints-steve-williams-as-chief-technology-office/1128/",
    "status": 200,
-   "timeMs": 2265,
-   "bytes": 215713,
+   "timeMs": 2667,
+   "bytes": 247757,
    "title": "Careficient Appoints Steve Williams as Chief Technology Officer - Careficient",
    "words": 813,
    "schemaTypes": [
@@ -904,7 +907,7 @@
      "id": "response-time",
      "label": "Fast server response",
      "status": "fail",
-     "detail": "2265 ms to full HTML",
+     "detail": "2667 ms to full HTML",
      "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
@@ -1093,7 +1096,7 @@
      "id": "server-rendered",
      "label": "Content in raw HTML (no JS needed)",
      "status": "pass",
-     "detail": "813 words in server HTML · text/HTML ratio 2.5%",
+     "detail": "813 words in server HTML · text/HTML ratio 2.2%",
      "fix": null,
      "weight": 3
     },
@@ -1156,8 +1159,8 @@
   {
    "url": "https://careficient.com/news/careficient-named-one-of-the-10-best-technology-solution-providers-in-2023/1125/",
    "status": 200,
-   "timeMs": 2473,
-   "bytes": 215207,
+   "timeMs": 3094,
+   "bytes": 247369,
    "title": "Careficient Named One of the 10 Best Technology Solution Providers in 2023 - Careficient",
    "words": 797,
    "schemaTypes": [
@@ -1194,7 +1197,7 @@
      "id": "response-time",
      "label": "Fast server response",
      "status": "fail",
-     "detail": "2473 ms to full HTML",
+     "detail": "3094 ms to full HTML",
      "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
@@ -1383,7 +1386,7 @@
      "id": "server-rendered",
      "label": "Content in raw HTML (no JS needed)",
      "status": "pass",
-     "detail": "797 words in server HTML · text/HTML ratio 2.5%",
+     "detail": "797 words in server HTML · text/HTML ratio 2.2%",
      "fix": null,
      "weight": 3
     },
@@ -1446,8 +1449,8 @@
   {
    "url": "https://careficient.com/news/careficient-signs-passages-hospice-as-a-landmark-enterprise-account/1131/",
    "status": 200,
-   "timeMs": 2389,
-   "bytes": 221009,
+   "timeMs": 2863,
+   "bytes": 253059,
    "title": "Careficient Signs Passages Hospice as a Landmark Enterprise Account - Careficient",
    "words": 1026,
    "schemaTypes": [
@@ -1484,7 +1487,7 @@
      "id": "response-time",
      "label": "Fast server response",
      "status": "fail",
-     "detail": "2389 ms to full HTML",
+     "detail": "2863 ms to full HTML",
      "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
@@ -1673,7 +1676,7 @@
      "id": "server-rendered",
      "label": "Content in raw HTML (no JS needed)",
      "status": "pass",
-     "detail": "1026 words in server HTML · text/HTML ratio 3.0%",
+     "detail": "1026 words in server HTML · text/HTML ratio 2.7%",
      "fix": null,
      "weight": 3
     },
@@ -1736,8 +1739,8 @@
   {
    "url": "https://careficient.com/news/careficient-appoints-gene-creach-as-chief-executive-officer/1147/",
    "status": 200,
-   "timeMs": 982,
-   "bytes": 218276,
+   "timeMs": 2988,
+   "bytes": 250461,
    "title": "Careficient Appoints Gene Creach as Chief Executive Officer - Careficient",
    "words": 849,
    "schemaTypes": [
@@ -1755,7 +1758,7 @@
     "Person"
    ],
    "scores": {
-    "seo": 91,
+    "seo": 88,
     "aeo": 42,
     "geo": 77
    },
@@ -1773,8 +1776,8 @@
      "category": "seo",
      "id": "response-time",
      "label": "Fast server response",
-     "status": "warn",
-     "detail": "982 ms to full HTML",
+     "status": "fail",
+     "detail": "2988 ms to full HTML",
      "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
@@ -1963,7 +1966,7 @@
      "id": "server-rendered",
      "label": "Content in raw HTML (no JS needed)",
      "status": "pass",
-     "detail": "849 words in server HTML · text/HTML ratio 2.5%",
+     "detail": "849 words in server HTML · text/HTML ratio 2.2%",
      "fix": null,
      "weight": 3
     },
@@ -2026,8 +2029,8 @@
   {
    "url": "https://careficient.com/news/careficient-announces-hospice-pharmacy-integration-with-onepoint-patient-care/1149/",
    "status": 200,
-   "timeMs": 2232,
-   "bytes": 216482,
+   "timeMs": 2671,
+   "bytes": 248894,
    "title": "Careficient Announces Hospice Pharmacy Integration with OnePoint Patient Care - Careficient",
    "words": 771,
    "schemaTypes": [
@@ -2064,7 +2067,7 @@
      "id": "response-time",
      "label": "Fast server response",
      "status": "fail",
-     "detail": "2232 ms to full HTML",
+     "detail": "2671 ms to full HTML",
      "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
@@ -2253,7 +2256,7 @@
      "id": "server-rendered",
      "label": "Content in raw HTML (no JS needed)",
      "status": "pass",
-     "detail": "771 words in server HTML · text/HTML ratio 2.5%",
+     "detail": "771 words in server HTML · text/HTML ratio 2.1%",
      "fix": null,
      "weight": 3
     },
@@ -2316,8 +2319,8 @@
   {
    "url": "https://careficient.com/news/denise-watson-joins-the-careficient-executive-team-as-vice-president-of-hospice-services/1151/",
    "status": 200,
-   "timeMs": 2219,
-   "bytes": 219887,
+   "timeMs": 2566,
+   "bytes": 251854,
    "title": "Denise Watson Joins the Careficient Executive Team as Vice President of Hospice Services - Careficient",
    "words": 945,
    "schemaTypes": [
@@ -2354,7 +2357,7 @@
      "id": "response-time",
      "label": "Fast server response",
      "status": "fail",
-     "detail": "2219 ms to full HTML",
+     "detail": "2566 ms to full HTML",
      "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
@@ -2543,7 +2546,7 @@
      "id": "server-rendered",
      "label": "Content in raw HTML (no JS needed)",
      "status": "pass",
-     "detail": "945 words in server HTML · text/HTML ratio 2.9%",
+     "detail": "945 words in server HTML · text/HTML ratio 2.5%",
      "fix": null,
      "weight": 3
     },
@@ -2606,8 +2609,8 @@
   {
    "url": "https://careficient.com/news/careficient-acquires-home-health-hospice-home-care-palliative-and-rcm-solutions-from-net-health/1153/",
    "status": 200,
-   "timeMs": 2208,
-   "bytes": 217607,
+   "timeMs": 2782,
+   "bytes": 249761,
    "title": "Careficient Acquires Home Health, Hospice, Home Care, Palliative and RCM Solutions from Net Health - Careficient",
    "words": 916,
    "schemaTypes": [
@@ -2644,7 +2647,7 @@
      "id": "response-time",
      "label": "Fast server response",
      "status": "fail",
-     "detail": "2208 ms to full HTML",
+     "detail": "2782 ms to full HTML",
      "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
@@ -2833,7 +2836,7 @@
      "id": "server-rendered",
      "label": "Content in raw HTML (no JS needed)",
      "status": "pass",
-     "detail": "916 words in server HTML · text/HTML ratio 2.8%",
+     "detail": "916 words in server HTML · text/HTML ratio 2.5%",
      "fix": null,
      "weight": 3
     },
@@ -2896,8 +2899,8 @@
   {
    "url": "https://careficient.com/news/careficient-announces-pharmacy-integration-with-enclara-pharmacia/1156/",
    "status": 200,
-   "timeMs": 2244,
-   "bytes": 216845,
+   "timeMs": 2388,
+   "bytes": 249116,
    "title": "Careficient Announces Pharmacy Integration with Enclara Pharmacia - Careficient",
    "words": 741,
    "schemaTypes": [
@@ -2934,7 +2937,7 @@
      "id": "response-time",
      "label": "Fast server response",
      "status": "fail",
-     "detail": "2244 ms to full HTML",
+     "detail": "2388 ms to full HTML",
      "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
@@ -3123,7 +3126,7 @@
      "id": "server-rendered",
      "label": "Content in raw HTML (no JS needed)",
      "status": "pass",
-     "detail": "741 words in server HTML · text/HTML ratio 2.4%",
+     "detail": "741 words in server HTML · text/HTML ratio 2.1%",
      "fix": null,
      "weight": 3
     },
@@ -3186,8 +3189,8 @@
   {
    "url": "https://careficient.com/news/careficient-emr-awarded-chap-verified-seal-certification/1158/",
    "status": 200,
-   "timeMs": 2225,
-   "bytes": 217118,
+   "timeMs": 2726,
+   "bytes": 249360,
    "title": "Careficient EMR Awarded “CHAP VERIFIED” Seal Certification - Careficient",
    "words": 817,
    "schemaTypes": [
@@ -3224,7 +3227,7 @@
      "id": "response-time",
      "label": "Fast server response",
      "status": "fail",
-     "detail": "2225 ms to full HTML",
+     "detail": "2726 ms to full HTML",
      "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
@@ -3413,7 +3416,7 @@
      "id": "server-rendered",
      "label": "Content in raw HTML (no JS needed)",
      "status": "pass",
-     "detail": "817 words in server HTML · text/HTML ratio 2.6%",
+     "detail": "817 words in server HTML · text/HTML ratio 2.3%",
      "fix": null,
      "weight": 3
     },
@@ -3476,8 +3479,8 @@
   {
    "url": "https://careficient.com/news/careficient-becomes-the-first-emr-solution-provider-to-receive-achc-accreditation/1160/",
    "status": 200,
-   "timeMs": 2231,
-   "bytes": 219101,
+   "timeMs": 2337,
+   "bytes": 251116,
    "title": "Careficient Becomes the First EMR Solution Provider to Receive ACHC Accreditation - Careficient",
    "words": 813,
    "schemaTypes": [
@@ -3514,7 +3517,7 @@
      "id": "response-time",
      "label": "Fast server response",
      "status": "fail",
-     "detail": "2231 ms to full HTML",
+     "detail": "2337 ms to full HTML",
      "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
@@ -3703,7 +3706,7 @@
      "id": "server-rendered",
      "label": "Content in raw HTML (no JS needed)",
      "status": "pass",
-     "detail": "813 words in server HTML · text/HTML ratio 2.6%",
+     "detail": "813 words in server HTML · text/HTML ratio 2.3%",
      "fix": null,
      "weight": 3
     },
@@ -3766,8 +3769,8 @@
   {
    "url": "https://careficient.com/news/careficient-ranks-no-1678-on-the-2022-inc-5000-annual-list/1163/",
    "status": 200,
-   "timeMs": 2189,
-   "bytes": 217992,
+   "timeMs": 2588,
+   "bytes": 250114,
    "title": "Careficient Ranks No.1678 on the 2022 Inc. 5000 Annual List - Careficient",
    "words": 1088,
    "schemaTypes": [
@@ -3804,7 +3807,7 @@
      "id": "response-time",
      "label": "Fast server response",
      "status": "fail",
-     "detail": "2189 ms to full HTML",
+     "detail": "2588 ms to full HTML",
      "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
@@ -3993,7 +3996,7 @@
      "id": "server-rendered",
      "label": "Content in raw HTML (no JS needed)",
      "status": "pass",
-     "detail": "1088 words in server HTML · text/HTML ratio 3.2%",
+     "detail": "1088 words in server HTML · text/HTML ratio 2.8%",
      "fix": null,
      "weight": 3
     },
@@ -4056,8 +4059,8 @@
   {
    "url": "https://careficient.com/news/careficient-broadens-pharmacy-solutions-with-highly-anticipated-betterrx-integration/1165/",
    "status": 200,
-   "timeMs": 2244,
-   "bytes": 217061,
+   "timeMs": 2359,
+   "bytes": 249201,
    "title": "Careficient Broadens Pharmacy Solutions with Highly Anticipated BetterRX Integration - Careficient",
    "words": 850,
    "schemaTypes": [
@@ -4094,7 +4097,7 @@
      "id": "response-time",
      "label": "Fast server response",
      "status": "fail",
-     "detail": "2244 ms to full HTML",
+     "detail": "2359 ms to full HTML",
      "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
@@ -4283,7 +4286,7 @@
      "id": "server-rendered",
      "label": "Content in raw HTML (no JS needed)",
      "status": "pass",
-     "detail": "850 words in server HTML · text/HTML ratio 2.7%",
+     "detail": "850 words in server HTML · text/HTML ratio 2.4%",
      "fix": null,
      "weight": 3
     },
@@ -4346,8 +4349,8 @@
   {
    "url": "https://careficient.com/news/careficient-and-celltrak-partner-for-evv-efficiency/1168/",
    "status": 200,
-   "timeMs": 765,
-   "bytes": 218235,
+   "timeMs": 2621,
+   "bytes": 250387,
    "title": "Careficient and CellTrak Partner for EVV Efficiency - Careficient",
    "words": 976,
    "schemaTypes": [
@@ -4365,7 +4368,7 @@
     "Person"
    ],
    "scores": {
-    "seo": 95,
+    "seo": 88,
     "aeo": 42,
     "geo": 77
    },
@@ -4383,9 +4386,9 @@
      "category": "seo",
      "id": "response-time",
      "label": "Fast server response",
-     "status": "pass",
-     "detail": "765 ms to full HTML",
-     "fix": null,
+     "status": "fail",
+     "detail": "2621 ms to full HTML",
+     "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
     {
@@ -4573,7 +4576,7 @@
      "id": "server-rendered",
      "label": "Content in raw HTML (no JS needed)",
      "status": "pass",
-     "detail": "976 words in server HTML · text/HTML ratio 3.0%",
+     "detail": "976 words in server HTML · text/HTML ratio 2.6%",
      "fix": null,
      "weight": 3
     },
@@ -4636,8 +4639,8 @@
   {
    "url": "https://careficient.com/news/careficient-releases-advanced-e-faxing-capabilities-as-an-add-on-to-the-core-suite-of-emr-solutions/1170/",
    "status": 200,
-   "timeMs": 2208,
-   "bytes": 218215,
+   "timeMs": 2418,
+   "bytes": 250389,
    "title": "Careficient Releases Advanced e-Faxing Capabilities as an Add-on to the Core Suite of EMR Solutions - Careficient",
    "words": 692,
    "schemaTypes": [
@@ -4674,7 +4677,7 @@
      "id": "response-time",
      "label": "Fast server response",
      "status": "fail",
-     "detail": "2208 ms to full HTML",
+     "detail": "2418 ms to full HTML",
      "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
@@ -4863,7 +4866,7 @@
      "id": "server-rendered",
      "label": "Content in raw HTML (no JS needed)",
      "status": "pass",
-     "detail": "692 words in server HTML · text/HTML ratio 2.2%",
+     "detail": "692 words in server HTML · text/HTML ratio 1.9%",
      "fix": null,
      "weight": 3
     },
@@ -4926,8 +4929,8 @@
   {
    "url": "https://careficient.com/news/careficient-launches-industry-leading-surveyor-portal-to-expedite-the-survey-process/1172/",
    "status": 200,
-   "timeMs": 2196,
-   "bytes": 215367,
+   "timeMs": 2605,
+   "bytes": 247616,
    "title": "Careficient Launches Industry Leading Surveyor Portal to Expedite the Survey Process - Careficient",
    "words": 701,
    "schemaTypes": [
@@ -4964,7 +4967,7 @@
      "id": "response-time",
      "label": "Fast server response",
      "status": "fail",
-     "detail": "2196 ms to full HTML",
+     "detail": "2605 ms to full HTML",
      "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
@@ -5153,7 +5156,7 @@
      "id": "server-rendered",
      "label": "Content in raw HTML (no JS needed)",
      "status": "pass",
-     "detail": "701 words in server HTML · text/HTML ratio 2.2%",
+     "detail": "701 words in server HTML · text/HTML ratio 1.9%",
      "fix": null,
      "weight": 3
     },
@@ -5216,8 +5219,8 @@
   {
    "url": "https://careficient.com/news/careficient-announces-expansion-of-rcm-services-to-home-health-and-hospice-agencies/1174/",
    "status": 200,
-   "timeMs": 2203,
-   "bytes": 215537,
+   "timeMs": 875,
+   "bytes": 247695,
    "title": "Careficient Announces Expansion of RCM Services to Home Health and Hospice Agencies - Careficient",
    "words": 702,
    "schemaTypes": [
@@ -5235,7 +5238,7 @@
     "Person"
    ],
    "scores": {
-    "seo": 88,
+    "seo": 91,
     "aeo": 42,
     "geo": 77
    },
@@ -5253,8 +5256,8 @@
      "category": "seo",
      "id": "response-time",
      "label": "Fast server response",
-     "status": "fail",
-     "detail": "2203 ms to full HTML",
+     "status": "warn",
+     "detail": "875 ms to full HTML",
      "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
@@ -5443,7 +5446,7 @@
      "id": "server-rendered",
      "label": "Content in raw HTML (no JS needed)",
      "status": "pass",
-     "detail": "702 words in server HTML · text/HTML ratio 2.2%",
+     "detail": "702 words in server HTML · text/HTML ratio 1.9%",
      "fix": null,
      "weight": 3
     },
@@ -5506,8 +5509,8 @@
   {
    "url": "https://careficient.com/news/careficient-makes-the-list-as-one-of-the-fastest-growing-private-companies-in-the-south-east/1176/",
    "status": 200,
-   "timeMs": 2163,
-   "bytes": 218655,
+   "timeMs": 2665,
+   "bytes": 250453,
    "title": "Careficient Makes the List as one of the Fastest-Growing Private Companies in the South East - Careficient",
    "words": 1078,
    "schemaTypes": [
@@ -5544,7 +5547,7 @@
      "id": "response-time",
      "label": "Fast server response",
      "status": "fail",
-     "detail": "2163 ms to full HTML",
+     "detail": "2665 ms to full HTML",
      "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
@@ -5733,7 +5736,7 @@
      "id": "server-rendered",
      "label": "Content in raw HTML (no JS needed)",
      "status": "pass",
-     "detail": "1078 words in server HTML · text/HTML ratio 3.2%",
+     "detail": "1078 words in server HTML · text/HTML ratio 2.8%",
      "fix": null,
      "weight": 3
     },
@@ -5796,8 +5799,8 @@
   {
    "url": "https://careficient.com/education/home-health-documentation-strategies-for-cms-audits/1190/",
    "status": 200,
-   "timeMs": 2186,
-   "bytes": 213424,
+   "timeMs": 2567,
+   "bytes": 245587,
    "title": "Home Health Documentation Strategies for CMS Audits - Careficient",
    "words": 504,
    "schemaTypes": [
@@ -5834,7 +5837,7 @@
      "id": "response-time",
      "label": "Fast server response",
      "status": "fail",
-     "detail": "2186 ms to full HTML",
+     "detail": "2567 ms to full HTML",
      "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
@@ -6023,7 +6026,7 @@
      "id": "server-rendered",
      "label": "Content in raw HTML (no JS needed)",
      "status": "pass",
-     "detail": "504 words in server HTML · text/HTML ratio 1.6%",
+     "detail": "504 words in server HTML · text/HTML ratio 1.4%",
      "fix": null,
      "weight": 3
     },
@@ -6086,8 +6089,8 @@
   {
    "url": "https://careficient.com/education/documentation-and-how-it-impacts-federal-government-audit-outcomes-in-hospice/1185/",
    "status": 200,
-   "timeMs": 2204,
-   "bytes": 213999,
+   "timeMs": 2609,
+   "bytes": 246124,
    "title": "Documentation and how it Impacts Federal Government Audit Outcomes in Hospice - Careficient",
    "words": 517,
    "schemaTypes": [
@@ -6124,7 +6127,7 @@
      "id": "response-time",
      "label": "Fast server response",
      "status": "fail",
-     "detail": "2204 ms to full HTML",
+     "detail": "2609 ms to full HTML",
      "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
@@ -6313,7 +6316,7 @@
      "id": "server-rendered",
      "label": "Content in raw HTML (no JS needed)",
      "status": "pass",
-     "detail": "517 words in server HTML · text/HTML ratio 1.6%",
+     "detail": "517 words in server HTML · text/HTML ratio 1.4%",
      "fix": null,
      "weight": 3
     },
@@ -6376,8 +6379,8 @@
   {
    "url": "https://careficient.com/education/home-health-case-management/1178/",
    "status": 200,
-   "timeMs": 2329,
-   "bytes": 211866,
+   "timeMs": 2357,
+   "bytes": 243960,
    "title": "Home Health Case Management - Careficient",
    "words": 458,
    "schemaTypes": [
@@ -6414,7 +6417,7 @@
      "id": "response-time",
      "label": "Fast server response",
      "status": "fail",
-     "detail": "2329 ms to full HTML",
+     "detail": "2357 ms to full HTML",
      "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
@@ -6603,7 +6606,7 @@
      "id": "server-rendered",
      "label": "Content in raw HTML (no JS needed)",
      "status": "pass",
-     "detail": "458 words in server HTML · text/HTML ratio 1.5%",
+     "detail": "458 words in server HTML · text/HTML ratio 1.3%",
      "fix": null,
      "weight": 3
     },
@@ -6666,8 +6669,8 @@
   {
    "url": "https://careficient.com/education/health-equity-as-a-strategy-for-quality-improvement-in-hospice/3487/",
    "status": 200,
-   "timeMs": 2333,
-   "bytes": 212501,
+   "timeMs": 2390,
+   "bytes": 244700,
    "title": "Health Equity as a Strategy for Quality Improvement in Hospice - Careficient",
    "words": 513,
    "schemaTypes": [
@@ -6704,7 +6707,7 @@
      "id": "response-time",
      "label": "Fast server response",
      "status": "fail",
-     "detail": "2333 ms to full HTML",
+     "detail": "2390 ms to full HTML",
      "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
@@ -6893,7 +6896,7 @@
      "id": "server-rendered",
      "label": "Content in raw HTML (no JS needed)",
      "status": "pass",
-     "detail": "513 words in server HTML · text/HTML ratio 1.7%",
+     "detail": "513 words in server HTML · text/HTML ratio 1.4%",
      "fix": null,
      "weight": 3
     },
@@ -6956,8 +6959,8 @@
   {
    "url": "https://careficient.com/education/home-health-proposed-rule-cy2024/3490/",
    "status": 200,
-   "timeMs": 2293,
-   "bytes": 211206,
+   "timeMs": 2760,
+   "bytes": 243458,
    "title": "Home Health Proposed Rule CY2024 - Careficient",
    "words": 461,
    "schemaTypes": [
@@ -6994,7 +6997,7 @@
      "id": "response-time",
      "label": "Fast server response",
      "status": "fail",
-     "detail": "2293 ms to full HTML",
+     "detail": "2760 ms to full HTML",
      "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
@@ -7183,7 +7186,7 @@
      "id": "server-rendered",
      "label": "Content in raw HTML (no JS needed)",
      "status": "pass",
-     "detail": "461 words in server HTML · text/HTML ratio 1.5%",
+     "detail": "461 words in server HTML · text/HTML ratio 1.3%",
      "fix": null,
      "weight": 3
     },
@@ -7246,8 +7249,8 @@
   {
    "url": "https://careficient.com/education/the-value-of-leadership-core-values-and-teamwork/3493/",
    "status": 200,
-   "timeMs": 760,
-   "bytes": 212132,
+   "timeMs": 2674,
+   "bytes": 244312,
    "title": "The Value of Leadership, Core Values and Teamwork - Careficient",
    "words": 514,
    "schemaTypes": [
@@ -7265,7 +7268,7 @@
     "Person"
    ],
    "scores": {
-    "seo": 95,
+    "seo": 88,
     "aeo": 42,
     "geo": 77
    },
@@ -7283,9 +7286,9 @@
      "category": "seo",
      "id": "response-time",
      "label": "Fast server response",
-     "status": "pass",
-     "detail": "760 ms to full HTML",
-     "fix": null,
+     "status": "fail",
+     "detail": "2674 ms to full HTML",
+     "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
     {
@@ -7473,7 +7476,7 @@
      "id": "server-rendered",
      "label": "Content in raw HTML (no JS needed)",
      "status": "pass",
-     "detail": "514 words in server HTML · text/HTML ratio 1.6%",
+     "detail": "514 words in server HTML · text/HTML ratio 1.4%",
      "fix": null,
      "weight": 3
     },
@@ -7536,8 +7539,8 @@
   {
    "url": "https://careficient.com/education/using-typical-atypical-opioids-for-managing-pain-end-of-life-care/3496/",
    "status": 200,
-   "timeMs": 2227,
-   "bytes": 212612,
+   "timeMs": 2346,
+   "bytes": 244731,
    "title": "Using Typical & Atypical Opioids for Managing Pain & End-of-life Care - Careficient",
    "words": 508,
    "schemaTypes": [
@@ -7574,7 +7577,7 @@
      "id": "response-time",
      "label": "Fast server response",
      "status": "fail",
-     "detail": "2227 ms to full HTML",
+     "detail": "2346 ms to full HTML",
      "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
@@ -7763,7 +7766,7 @@
      "id": "server-rendered",
      "label": "Content in raw HTML (no JS needed)",
      "status": "pass",
-     "detail": "508 words in server HTML · text/HTML ratio 1.7%",
+     "detail": "508 words in server HTML · text/HTML ratio 1.4%",
      "fix": null,
      "weight": 3
     },
@@ -7826,8 +7829,8 @@
   {
    "url": "https://careficient.com/education/death-with-dignity-in-hospice-home-health/3499/",
    "status": 200,
-   "timeMs": 2238,
-   "bytes": 212094,
+   "timeMs": 2421,
+   "bytes": 244223,
    "title": "Death with Dignity in Hospice & Home Health - Careficient",
    "words": 503,
    "schemaTypes": [
@@ -7864,7 +7867,7 @@
      "id": "response-time",
      "label": "Fast server response",
      "status": "fail",
-     "detail": "2238 ms to full HTML",
+     "detail": "2421 ms to full HTML",
      "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
@@ -8053,7 +8056,7 @@
      "id": "server-rendered",
      "label": "Content in raw HTML (no JS needed)",
      "status": "pass",
-     "detail": "503 words in server HTML · text/HTML ratio 1.6%",
+     "detail": "503 words in server HTML · text/HTML ratio 1.4%",
      "fix": null,
      "weight": 3
     },
@@ -8116,8 +8119,8 @@
   {
    "url": "https://careficient.com/news/hhcn-voices-spotlights-careficient/3541/",
    "status": 200,
-   "timeMs": 2193,
-   "bytes": 228851,
+   "timeMs": 2740,
+   "bytes": 260940,
    "title": "HHCN Voices spotlights Careficient - Careficient",
    "words": 2184,
    "schemaTypes": [
@@ -8154,7 +8157,7 @@
      "id": "response-time",
      "label": "Fast server response",
      "status": "fail",
-     "detail": "2193 ms to full HTML",
+     "detail": "2740 ms to full HTML",
      "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
@@ -8343,7 +8346,7 @@
      "id": "server-rendered",
      "label": "Content in raw HTML (no JS needed)",
      "status": "pass",
-     "detail": "2184 words in server HTML · text/HTML ratio 5.8%",
+     "detail": "2184 words in server HTML · text/HTML ratio 5.1%",
      "fix": null,
      "weight": 3
     },
@@ -8406,8 +8409,8 @@
   {
    "url": "https://careficient.com/news/careficient-emr-empowers-agencies-with-robust-self-training-program-careficient-university/3544/",
    "status": 200,
-   "timeMs": 2197,
-   "bytes": 216865,
+   "timeMs": 2793,
+   "bytes": 249042,
    "title": "Careficient EMR Empowers Agencies with Robust Self-Training Program Careficient University - Careficient",
    "words": 896,
    "schemaTypes": [
@@ -8444,7 +8447,7 @@
      "id": "response-time",
      "label": "Fast server response",
      "status": "fail",
-     "detail": "2197 ms to full HTML",
+     "detail": "2793 ms to full HTML",
      "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
@@ -8633,7 +8636,7 @@
      "id": "server-rendered",
      "label": "Content in raw HTML (no JS needed)",
      "status": "pass",
-     "detail": "896 words in server HTML · text/HTML ratio 2.7%",
+     "detail": "896 words in server HTML · text/HTML ratio 2.4%",
      "fix": null,
      "weight": 3
     },
@@ -8696,8 +8699,8 @@
   {
    "url": "https://careficient.com/news/cms-to-mandate-home-health-employees-get-covid-shot-or-agency-risks-losing-medicare-reimbursement/3547/",
    "status": 200,
-   "timeMs": 2197,
-   "bytes": 216545,
+   "timeMs": 2449,
+   "bytes": 248819,
    "title": "CMS to mandate Home Health employees get Covid shot, or agency risks losing Medicare reimbursement - Careficient",
    "words": 936,
    "schemaTypes": [
@@ -8734,7 +8737,7 @@
      "id": "response-time",
      "label": "Fast server response",
      "status": "fail",
-     "detail": "2197 ms to full HTML",
+     "detail": "2449 ms to full HTML",
      "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
@@ -8923,7 +8926,7 @@
      "id": "server-rendered",
      "label": "Content in raw HTML (no JS needed)",
      "status": "pass",
-     "detail": "936 words in server HTML · text/HTML ratio 2.9%",
+     "detail": "936 words in server HTML · text/HTML ratio 2.5%",
      "fix": null,
      "weight": 3
     },
@@ -8986,8 +8989,8 @@
   {
    "url": "https://careficient.com/news/flex-for-checks-and-home-health-agencies-you-can-make-a-difference/3549/",
    "status": 200,
-   "timeMs": 758,
-   "bytes": 213525,
+   "timeMs": 2717,
+   "bytes": 245487,
    "title": "Flex for Checks and Home Health Agencies - You Can Make a Difference - Careficient",
    "words": 576,
    "schemaTypes": [
@@ -9005,7 +9008,7 @@
     "Person"
    ],
    "scores": {
-    "seo": 95,
+    "seo": 88,
     "aeo": 42,
     "geo": 86
    },
@@ -9023,9 +9026,9 @@
      "category": "seo",
      "id": "response-time",
      "label": "Fast server response",
-     "status": "pass",
-     "detail": "758 ms to full HTML",
-     "fix": null,
+     "status": "fail",
+     "detail": "2717 ms to full HTML",
+     "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
     {
@@ -9213,7 +9216,7 @@
      "id": "server-rendered",
      "label": "Content in raw HTML (no JS needed)",
      "status": "pass",
-     "detail": "576 words in server HTML · text/HTML ratio 1.8%",
+     "detail": "576 words in server HTML · text/HTML ratio 1.6%",
      "fix": null,
      "weight": 3
     },
@@ -9276,8 +9279,8 @@
   {
    "url": "https://careficient.com/news/careficient-named-one-of-americas-fastest-growing-companies-by-inc-magazine-ranks-no-1616/3551/",
    "status": 200,
-   "timeMs": 2200,
-   "bytes": 218957,
+   "timeMs": 2469,
+   "bytes": 250994,
    "title": "Careficient named one of America’s Fastest-Growing Companies by Inc. Magazine. Ranks No. 1,616 - Careficient",
    "words": 1038,
    "schemaTypes": [
@@ -9314,7 +9317,7 @@
      "id": "response-time",
      "label": "Fast server response",
      "status": "fail",
-     "detail": "2200 ms to full HTML",
+     "detail": "2469 ms to full HTML",
      "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
@@ -9503,7 +9506,7 @@
      "id": "server-rendered",
      "label": "Content in raw HTML (no JS needed)",
      "status": "pass",
-     "detail": "1038 words in server HTML · text/HTML ratio 3.1%",
+     "detail": "1038 words in server HTML · text/HTML ratio 2.7%",
      "fix": null,
      "weight": 3
     },
@@ -9566,8 +9569,8 @@
   {
    "url": "https://careficient.com/news/cms-announces-changes-for-notice-of-admission-replacing-rap-in-2022/3555/",
    "status": 200,
-   "timeMs": 2223,
-   "bytes": 213067,
+   "timeMs": 2625,
+   "bytes": 245061,
    "title": "CMS Announces Changes for Notice of Admission Replacing RAP in 2022 - Careficient",
    "words": 547,
    "schemaTypes": [
@@ -9604,7 +9607,7 @@
      "id": "response-time",
      "label": "Fast server response",
      "status": "fail",
-     "detail": "2223 ms to full HTML",
+     "detail": "2625 ms to full HTML",
      "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
@@ -9793,7 +9796,7 @@
      "id": "server-rendered",
      "label": "Content in raw HTML (no JS needed)",
      "status": "pass",
-     "detail": "547 words in server HTML · text/HTML ratio 1.7%",
+     "detail": "547 words in server HTML · text/HTML ratio 1.5%",
      "fix": null,
      "weight": 3
     },
@@ -9856,8 +9859,8 @@
   {
    "url": "https://careficient.com/news/careficient-appoints-brad-caldwell-chief-operating-officer/3553/",
    "status": 200,
-   "timeMs": 2224,
-   "bytes": 211848,
+   "timeMs": 2508,
+   "bytes": 244405,
    "title": "Careficient appoints Brad Caldwell Chief Operating Officer - Careficient",
    "words": 503,
    "schemaTypes": [
@@ -9894,7 +9897,7 @@
      "id": "response-time",
      "label": "Fast server response",
      "status": "fail",
-     "detail": "2224 ms to full HTML",
+     "detail": "2508 ms to full HTML",
      "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
@@ -10083,7 +10086,7 @@
      "id": "server-rendered",
      "label": "Content in raw HTML (no JS needed)",
      "status": "pass",
-     "detail": "503 words in server HTML · text/HTML ratio 1.6%",
+     "detail": "503 words in server HTML · text/HTML ratio 1.4%",
      "fix": null,
      "weight": 3
     },
@@ -10146,8 +10149,8 @@
   {
    "url": "https://careficient.com/news/wound-documentation-to-avoid-lost-revenue/3557/",
    "status": 200,
-   "timeMs": 2203,
-   "bytes": 212410,
+   "timeMs": 2447,
+   "bytes": 244546,
    "title": "Wound Documentation to Avoid Lost Revenue - Careficient",
    "words": 600,
    "schemaTypes": [
@@ -10184,7 +10187,7 @@
      "id": "response-time",
      "label": "Fast server response",
      "status": "fail",
-     "detail": "2203 ms to full HTML",
+     "detail": "2447 ms to full HTML",
      "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
@@ -10373,7 +10376,7 @@
      "id": "server-rendered",
      "label": "Content in raw HTML (no JS needed)",
      "status": "pass",
-     "detail": "600 words in server HTML · text/HTML ratio 1.8%",
+     "detail": "600 words in server HTML · text/HTML ratio 1.6%",
      "fix": null,
      "weight": 3
     },
@@ -10436,8 +10439,8 @@
   {
    "url": "https://careficient.com/education/courageous-conversations-de-prescribing-medications-to-ensure-patients-die-a-good-death/3502/",
    "status": 200,
-   "timeMs": 2180,
-   "bytes": 213554,
+   "timeMs": 2344,
+   "bytes": 245723,
    "title": "Courageous Conversations: De-prescribing Medications to Ensure Patients 'Die a Good Death' - Careficient",
    "words": 571,
    "schemaTypes": [
@@ -10474,7 +10477,7 @@
      "id": "response-time",
      "label": "Fast server response",
      "status": "fail",
-     "detail": "2180 ms to full HTML",
+     "detail": "2344 ms to full HTML",
      "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
@@ -10663,7 +10666,7 @@
      "id": "server-rendered",
      "label": "Content in raw HTML (no JS needed)",
      "status": "pass",
-     "detail": "571 words in server HTML · text/HTML ratio 1.8%",
+     "detail": "571 words in server HTML · text/HTML ratio 1.6%",
      "fix": null,
      "weight": 3
     },
@@ -10690,7 +10693,7 @@
      "id": "freshness",
      "label": "Freshness date signal",
      "status": "warn",
-     "detail": "Updated 1013 days ago",
+     "detail": "Updated 1014 days ago",
      "fix": "Expose dateModified in schema and keep key pages updated within 12 months.",
      "weight": 1
     },
@@ -10726,8 +10729,8 @@
   {
    "url": "https://careficient.com/education/home-health-final-rule/3505/",
    "status": 200,
-   "timeMs": 2186,
-   "bytes": 211736,
+   "timeMs": 2552,
+   "bytes": 243724,
    "title": "Home Health Final Rule - Careficient",
    "words": 497,
    "schemaTypes": [
@@ -10764,7 +10767,7 @@
      "id": "response-time",
      "label": "Fast server response",
      "status": "fail",
-     "detail": "2186 ms to full HTML",
+     "detail": "2552 ms to full HTML",
      "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
@@ -10953,7 +10956,7 @@
      "id": "server-rendered",
      "label": "Content in raw HTML (no JS needed)",
      "status": "pass",
-     "detail": "497 words in server HTML · text/HTML ratio 1.6%",
+     "detail": "497 words in server HTML · text/HTML ratio 1.4%",
      "fix": null,
      "weight": 3
     },
@@ -10980,7 +10983,7 @@
      "id": "freshness",
      "label": "Freshness date signal",
      "status": "warn",
-     "detail": "Updated 1013 days ago",
+     "detail": "Updated 1014 days ago",
      "fix": "Expose dateModified in schema and keep key pages updated within 12 months.",
      "weight": 1
     },
@@ -11016,8 +11019,8 @@
   {
    "url": "https://careficient.com/education/visioneering-home-health-and-hospice/3813/",
    "status": 200,
-   "timeMs": 2154,
-   "bytes": 212440,
+   "timeMs": 2435,
+   "bytes": 244588,
    "title": "Visioneering Home Health and Hospice - Careficient",
    "words": 551,
    "schemaTypes": [
@@ -11054,7 +11057,7 @@
      "id": "response-time",
      "label": "Fast server response",
      "status": "fail",
-     "detail": "2154 ms to full HTML",
+     "detail": "2435 ms to full HTML",
      "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
@@ -11243,7 +11246,7 @@
      "id": "server-rendered",
      "label": "Content in raw HTML (no JS needed)",
      "status": "pass",
-     "detail": "551 words in server HTML · text/HTML ratio 1.7%",
+     "detail": "551 words in server HTML · text/HTML ratio 1.5%",
      "fix": null,
      "weight": 3
     },
@@ -11270,7 +11273,7 @@
      "id": "freshness",
      "label": "Freshness date signal",
      "status": "warn",
-     "detail": "Updated 1013 days ago",
+     "detail": "Updated 1014 days ago",
      "fix": "Expose dateModified in schema and keep key pages updated within 12 months.",
      "weight": 1
     },
@@ -11306,8 +11309,8 @@
   {
    "url": "https://careficient.com/education/age-friendly-care-at-home-individualizing-patient-care-to-achieve-better-outcomes/3808/",
    "status": 200,
-   "timeMs": 2152,
-   "bytes": 213731,
+   "timeMs": 2290,
+   "bytes": 245852,
    "title": "Age Friendly Care at Home – Individualizing Patient Care to Achieve Better Outcomes - Careficient",
    "words": 552,
    "schemaTypes": [
@@ -11344,7 +11347,7 @@
      "id": "response-time",
      "label": "Fast server response",
      "status": "fail",
-     "detail": "2152 ms to full HTML",
+     "detail": "2290 ms to full HTML",
      "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
@@ -11533,7 +11536,7 @@
      "id": "server-rendered",
      "label": "Content in raw HTML (no JS needed)",
      "status": "pass",
-     "detail": "552 words in server HTML · text/HTML ratio 1.7%",
+     "detail": "552 words in server HTML · text/HTML ratio 1.5%",
      "fix": null,
      "weight": 3
     },
@@ -11596,8 +11599,8 @@
   {
    "url": "https://careficient.com/education/the-new-world-of-home-health-surveys-in-2024/3965/",
    "status": 200,
-   "timeMs": 2137,
-   "bytes": 212624,
+   "timeMs": 2241,
+   "bytes": 244753,
    "title": "The New World of Home Health Surveys in 2024 - Careficient",
    "words": 571,
    "schemaTypes": [
@@ -11634,7 +11637,7 @@
      "id": "response-time",
      "label": "Fast server response",
      "status": "fail",
-     "detail": "2137 ms to full HTML",
+     "detail": "2241 ms to full HTML",
      "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
@@ -11823,7 +11826,7 @@
      "id": "server-rendered",
      "label": "Content in raw HTML (no JS needed)",
      "status": "pass",
-     "detail": "571 words in server HTML · text/HTML ratio 1.8%",
+     "detail": "571 words in server HTML · text/HTML ratio 1.6%",
      "fix": null,
      "weight": 3
     },
@@ -11886,8 +11889,8 @@
   {
    "url": "https://careficient.com/education/grace-for-the-broken-heart/4018/",
    "status": 200,
-   "timeMs": 2133,
-   "bytes": 211843,
+   "timeMs": 2234,
+   "bytes": 243988,
    "title": "Grace for the Broken Heart - Careficient",
    "words": 514,
    "schemaTypes": [
@@ -11924,7 +11927,7 @@
      "id": "response-time",
      "label": "Fast server response",
      "status": "fail",
-     "detail": "2133 ms to full HTML",
+     "detail": "2234 ms to full HTML",
      "fix": "Improve TTFB: enable caching/CDN, reduce server work on page render.",
      "weight": 2
     },
@@ -12113,7 +12116,7 @@
      "id": "server-rendered",
      "label": "Content in raw HTML (no JS needed)",
      "status": "pass",
-     "detail": "514 words in server HTML · text/HTML ratio 1.6%",
+     "detail": "514 words in server HTML · text/HTML ratio 1.4%",
      "fix": null,
      "weight": 3
     },
